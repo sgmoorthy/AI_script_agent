@@ -1,0 +1,21 @@
+# Core Dependencies
+requests>=2.31.0
+python-dotenv>=1.0.0
+schedule>=1.2.0
+
+# Google AI & YouTube
+google-generativeai>=0.3.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+google-api-python-client>=2.108.0
+
+# Video Processing
+moviepy>=1.0.3
+Pillow>=10.1.0
+
+# Text-to-Speech
+edge-tts>=6.1.9
+
+# Utilities
+tenacity>=8.2.3
+pydantic>=2.5.0
